@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Phone Number</th>
+        <th>Security Level</th>
+        <th>Login Password</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td>{{ r["name"] }}</td>
+        <td>{{ r["age"] }}</td>
+        <td>{{ r["phone"] }}</td>
+        <td>{{ r["security_level"] }}</td>
+        <td>{{ r["login_password"] }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}

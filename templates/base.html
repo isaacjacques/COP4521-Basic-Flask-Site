@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basic Flask Website</title>
+</head>
+<body>
+  <div>
+    <header>
+      <h1>Employee</h1>
+    </header>
+
+    {% block content %}{% endblock %}
+
+    <p style="margin-top:2rem;"><a href="{{ url_for('home') }}">back to home</a></p>
+  </div>
+</body>
+</html>

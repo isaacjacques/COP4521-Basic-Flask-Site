@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+  <table>
+    <thead>
+      <tr>
+        <th>Pay Raise Id</th>
+        <th>Emp Id</th>
+        <th>Pay Raise Date</th>
+        <th>Raise Amt</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td>{{ r["pay_raise_id"] }}</td>
+        <td>{{ r["emp_id"] }}</td>
+        <td>{{ r["pay_raise_date"] }}</td>
+        <td>{{ "%.2f"|format(r["raise_amt"]) }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}

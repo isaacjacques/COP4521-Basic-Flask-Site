@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+  <p><a class="btn" href="{{ url_for('enternew') }}">Add new Employee</a></p>
+  <p><a class="btn" href="{{ url_for('list_employees') }}">List Employees</a></p>
+  <p><a class="btn" href="{{ url_for('list_pay_raises') }}">List Pay Raises</a></p>
+{% endblock %}
